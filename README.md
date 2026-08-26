@@ -2,6 +2,8 @@
 
 Assignment A — Mirai Labs Software Developer Intern technical assessment.
 
+**Live demo:** [placement-scheduler.streamlit.app](https://placement-scheduler.streamlit.app/)
+
 ## Problem
 
 35 companies, 800 students, 4 days, 20 rooms. Build the system that
